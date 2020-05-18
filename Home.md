@@ -9,5 +9,6 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 1. [...]
 1. The Emperor undying has abolished death. At a price.
 
-Other pages
+# Other pages
+
 [Lore Ideas](Lore ideas)
