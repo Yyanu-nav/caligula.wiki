@@ -6,7 +6,7 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 
 # The Axioms of Caligula
 1. All wealth, power, and influence derive from the Collisuem.
-1. [...]
-1. The Emperor undying has abolished death. At a price.
+1. Social caste is immutable, but through combat a gladiator can rise to any station.
+1. The Emperor undying has abolished death, at a price.
 
 
