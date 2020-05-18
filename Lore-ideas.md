@@ -1,0 +1,12 @@
+One idea for a relaxed lore. That means it should be easy for a new player to get into without having to become an expert on Ancient Rome, or Conan novels.
+
+**Emperor Undying:**
+Exile is a plane of existence. The Conan Exiles lore is all exactly as described in the Game. However a particularly depraved Roman Emperor say Caligula perhaps in his quest to evade mortality used dark arts to find his way here along with some of his lictors and key members of his court. Once in Exile he was able to found a shadow of his former Empire. The power of the ghost wall and the bracelets have been co-opted by the Emperor to serve his ambitions. 
+
+[...]
+
+The centerpiece of New Rome is the Circus, where every manner of blood sport is pursued to the highest level of excellence and the lowest level of depravity. While the city operates like other cities with rigid class hierarchies, social mobility is available to all who would brave the Circus. 
+
+**Cesspool of the multiverse**
+Gateways to Exile exist in all planes of existence, all realities and alternate universes. So virtually any backstory is possible, although it hardly matters. Character might have found their way to Exile intentionally using magic or arcane technology to make the jump. Others perhaps ended up here by taking the wrong turn in a dream or hallucination. Perhaps in some realms people are sent here by others for punishment, or scientific research, or even recreation. Maybe even some people walking the streets of New Rome are merely puppets controlled by cynical godlike beings watching the world through the eyes of their hapless avatars.  Maybe it doesn't matter. Only one thing is true, there is no known escape.
+
