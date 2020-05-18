@@ -11,4 +11,4 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 
 # Other pages
 
-[Lore Ideas](Lore ideas)
+[Lore Ideas](Lore Ideas)
