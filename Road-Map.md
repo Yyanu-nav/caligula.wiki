@@ -1,7 +1,8 @@
-1. Implement the simplest possible iteration of the concept.
-2. Prototype and playtest.
-3. Use lessons learned to redevelop. 
+1 Implement the simplest possible iteration of the concept.
+1 Prototype and playtest.
+1 Use lessons learned to redevelop. 
 
+---
 1. The simplest iteration of the circus maximus would be a "circus minimus"
 1. Create a simple arena. 
 1. Create a simple rule set that gives players the incentive to fight or take interest in fights.
