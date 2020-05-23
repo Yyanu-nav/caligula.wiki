@@ -1,3 +1,3 @@
 Describing a day in the life of a player or a character is a method for generating specs taught and practiced by the Dwarf Fortress team. Often a little story or snippet of lore teach lessons about the game mechanics.
 
-One day Yyanu woke up in the warrior barracks.  
+One day Yyanu woke up in the warrior barracks well before dawn. She had not slept long but felt incredibly alert. Today was the opening of her first _munera_. She was surprised to not feel nervous. Certainly she feels nothing like the anxiety she had felt when she first met the Editor of this troop. 
