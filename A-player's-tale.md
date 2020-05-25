@@ -8,7 +8,7 @@ After creation I find myself in the desert. However the scene is slightly differ
 
 I talk to him and he greets me as gated exile. "what does that mean?" I ask. 
 
-"You, like everyone else to pass this was has been exiled to this land though a gate. I know nothing of what lay behind but I can tell you, I have never heard of anyone to return to their own world or land.  I am here because the Emperor Undying, Necrolord Supreme welcomes all gated ones into his compassionate and loving embrace." 
+"You, like everyone else to pass this way has come though a World Gate. I have no idea where you have come from but I can tell you, I have never heard of anyone to return to their own world or land.  I am here because the Emperor Undying, Necrolord Supreme welcomes all gated ones into his compassionate and loving embrace." 
 
 Upon further questioning. He introduces himself to me as Marus, Lanasta and man-at-arms to Galeta Proctor of [the City] and Editor Primus of the Emperors Undying's Games. He explains that all roads lead to the Arena where, freed from the fear of eternal death by the Emperors Blessing, the greatest warriors from all lands compete to prove their worth. This is a alot to unpack so he directs me to a rugged notice board nearby. On it are several notes which I can read and learn more lore.
 
