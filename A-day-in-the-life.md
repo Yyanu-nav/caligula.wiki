@@ -1,4 +1,9 @@
 Describing a day in the life of a player or a character is a method for generating specs taught and practiced by the Dwarf Fortress team. Often a little story or snippet of lore teach lessons about the game mechanics.
+---
+Edit: since writing "a players tale" some of the lore in Yyanu's backstory is already contradicted. But I don't care too much for now it will all work out.
+
+---
+
 
 One day Yyanu woke up in the warrior barracks well before dawn. She had not slept long but felt incredibly alert. Today was a perfectly fine day to die. It was the first day the opening of her first _munera_. She was surprised to not feel nervous. Certainly she feels nothing like the anxiety she had felt when she first met Domitia the Editor of this troop. On that day she came to negotiate and audition. She wished Domitia to "buy" her mother's debt from the death cult that held Yyanu since the day she was born. If she remained in their service she would not pay it off until and unless she lived to be 79 year. And if by any chance she bore a child while in the cults service the child would incur more debt and Yyanu would likely pass hers on. If Domitia decided she was a worthwhile investment, Yyanu could earn her freedom in 15 years. Sooner if she did well enough in the arena to win prize money.  But best of all, even if she was not successful and died in the ring, her debt (and that of her mother's)would die with her. Although Yyanu's mother had long since passed into the void a final time, in her mind the debt weighed upon the woman even in the afterlife and that knowledge also weighed Yyanu down as well. 
 
