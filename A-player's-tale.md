@@ -23,6 +23,7 @@ Suppose I shrug off his warnings and keep walking down the highway.  I come acro
 If I ignore this, there is a hostile NPC waiting just a little farther up the road who will attack me.  I can escape probably, but this is really the last warning. If I die, I'll return to the caravan.  Suppose then I run back to the caravan and tell Marus I want to join the Plebeians. Since I'm thinking I'm a veteran soldier I think this makes sense. He congratulates me on being so sensible and warps me to the city stables for orientation.
 
 On the other hand if I had gone to speak with Galeta, I might have been subjected to more rigorous cross examination but supposing I passed she would have warped me to the palace.
+
 ---
 Some literary sources I've already incorporated into this lore now:
 * Roman history stuff obviously.
