@@ -22,9 +22,9 @@ I ask "What about gladiators? Isn't that the theme of this server?"
 
 ---
 Some literary sources I've already incorporated into this lore now:
-(1) Roman history stuff obviously.
-(2) _Gate of Ivrel_ by C.J. Cherryh - the "gates" that bring people to the exiled lands are inspired by this.  Also the concept of "claiming".
-(3) _Gideon the Ninth_ by Tamsyn Muir - the Emperor Undying necrolord supreme etc.   
+* Roman history stuff obviously.
+* _Gate of Ivrel_ by C.J. Cherryh - the "gates" that bring people to the exiled lands are inspired by this.  Also the concept of "claiming".
+* _Gideon the Ninth_ by Tamsyn Muir - the Emperor Undying necrolord supreme etc.   
 
 
 
