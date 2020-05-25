@@ -1,6 +1,4 @@
-This is how I would like to have reason to describe a positive introduction to a server.
-
-I logged into the server with the barest idea of what to expect. I had not yet read the discord pages though I knew they existed. I am aware discord will be mandatory to verify my character.
+I logged into the server with the barest idea of what to expect. I had not yet read the discord pages though I knew they existed. I am aware discord will be mandatory at some point to verify my character.
 
 In character creation I created an older Vendyhan woman named Yyanu. I have silver hair, a hardened look, and well defined physique. I'm hoping to play a seasoned veteran of combat looking to transition from living by the blade to something more sustainable in my middle age. Maybe a woman with hopes of leaving something other than a trail of dead men as her legacy.
 
@@ -20,6 +18,11 @@ I ask "What about gladiators? Isn't that the theme of this server?"
 
 "Yes," replies Marus with a smile "fear not. All roads lead to the Arena. You will find your way there if you desire it no matter which choice you make here."
 
+Suppose I shrug off his warnings and keep walking down the highway.  I come across one more warning about how difficult a path I am choosing, particularly that there is no newb protection in the game and I can expect grief if I proceed alone. 
+
+If I ignore this, there is a hostile NPC waiting just a little farther up the road who will attack me.  I can escape probably, but this is really the last warning. If I die, I'll return to the caravan.  Suppose then I run back to the caravan and tell Marus I want to join the Plebeians. Since I'm thinking I'm a veteran soldier I think this makes sense. He congratulates me on being so sensible and warps me to the city stables for orientation.
+
+On the other hand if I had gone to speak with Galeta, I might have been subjected to more rigorous cross examination but supposing I passed she would have warped me to the palace.
 ---
 Some literary sources I've already incorporated into this lore now:
 * Roman history stuff obviously.
