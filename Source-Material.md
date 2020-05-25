@@ -13,3 +13,7 @@
 * The Guilds (Assassins and Messengers)
   * Foreigner Series by C.J. Cherryh (mostly)
   * Discworld books by Terry Pratchett (somewhat)
+
+* For magic duels 
+  * See _Wicked Saints_ by Emily Duncan
+
