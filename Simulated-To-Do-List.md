@@ -5,10 +5,10 @@
 4. Invite play testers staff
 5. Develop content through mods
 6. Build Admin town
-  1. colliseum
-  2. player housing
-  3. Facilities
-  4. IC admin locations
+    1. colliseum
+    2. player housing
+    3. Facilities
+    4. IC admin locations
 7. place NPCs
 8. Writing tasks
 > 
