@@ -1,3 +1,13 @@
+# Fundeath and Undeath?
+How do games make the threat of death by combat consequential and interesting without destroying fun?
+
+I enjoyed the #deathclaim rules on ISE but there were other players who bitterly complained about other players suicides. 
+
+The rules on Burning sands confuse me... strong admonition against self claim for perma.
+
+Perma? I don't much care either way.  I guess it makes sense the way it is handled in Torch.
+
+
 # PvP & reputation
 Imagine this: a player reputation ranking system to regulate aggression. I would still like a kill/death claim system. But in addition, characters can have reputation tiers. Based on choices, RP, and behavior. If your rep is bad, you might be free to kill by others without repercussion, (Inspired by Saurons list in mume). Practicing KOS might get you on this list for example. 
 
