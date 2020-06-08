@@ -23,7 +23,7 @@ Rights of choice. Here are a list of choices that could be distributed between f
 6. Weapons
     1. mixed
     2. matched
-7. Medium (ooc choice)
+7. Mode(ooc choice)
     1. PVP
     2. RP
 8. RP additions
@@ -33,10 +33,11 @@ Of those choices Termination, Weapons, and Medium are perhaps tactically most si
 Example: Yyanu has been insulted by Katja and demands satisfaction. Katja apologizes and offers her a kiss. Yyanu accepts and they go out of site and there is no duel. RP success!
 
 Example: Derko was rude to Katja. Yyanu demands satisfaction for her beloved's sake. Derko says fine let us duel to the death. (First choice taken: termination). Yyanu says we shall duel to the death using matched swords, (second choice
-taken). Derko then says out of character that the combat will be resolved by RP. Time and place can be agreed upon by popular convention; or law; or between the seconds.
+taken). Derko then says out of character that the combat will be resolved by RP (third choice Mode). Time and place can be agreed upon by popular convention; or law; or between the seconds.
 
 Anytime after another party has made a choice, the other party may withdraw or forfeit and the penalty will be as though they had lost the duel (except for the consequences of the duel itself).
 
+The duelists arrive at the time and place and 
 
 Example: 
 
