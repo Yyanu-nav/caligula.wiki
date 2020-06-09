@@ -1,0 +1,3 @@
+Invoke Dwarf Fortress to really really really encourage players to remember that losing is fun and that they should embrace opportunities to lose when they come along and be grateful for them.  Likewise remember that offering another player the chance to lose big is a gift. Therefore 'owning' someone is an act of affection not aggression. And 'getting owned' is a victory.
+
+Another thing to learn from DF players is that the best way to get pleasure out of defeat is to share it. Postmortem narratives should be encouraged and celebrated in Discord or any other forum.
