@@ -1,4 +1,4 @@
-A further pastiche of _Gate _and _Gideon_: to combine the _ilin _claiming custom from _Gate of Ivrel_ and some necromantic lore, here's an idea.
+A further pastiche of _Gate_ and _Gideon_: to combine the _ilin_ claiming custom from _Gate of Ivrel_ and some necromantic lore, here's an idea.
 
 Soul debt can be incurred in various ways but always voluntarily, either explicitly by pledging your soul to another person OR through custom... like an _ilin_ accepting food and hearth hospitality from a _liyo_ (noble).  In play it means the debtor is honour bound to be loyal and obedient to the soul creditor. In Exile here, it also gives the creditor a veto power over your resurrection. If you die while in soul debt you will not be resurrected IC without approval by the creditor.
 
