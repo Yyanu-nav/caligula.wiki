@@ -1,3 +1,8 @@
+# Good Meta is Good
+Every other RP server I've seen has strict rules about metagaming. It's considered harmful and immersion breaking. I would like to turn that on its head and say that every server is rife with meta gaming and they are better for it. In this server rather than outlaw and shame the meta, I want to praise and encourage good meta gaming.
+
+For example, knowing the rules and following them is a form of meta. Also, knowing the game mechanics and making IC choice that will offer more fruitful RP is good meta. Translating OOC knowledge well into IC lore is good meta. But I forget if there was a specific inspiration for this comment. I'll be back.
+
 # Fundeath and Undeath?
 How do games make the threat of death by combat consequential and interesting without destroying fun?
 
