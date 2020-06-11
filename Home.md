@@ -9,6 +9,7 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 * [[Project list]]
 * [[Road Map]]
 * [[Server pitch]]
+* [[Simplest Plan]]
 ## Stories
 Examples of player and character experiences aspired to by this design.
 * [[A day in the life]]
@@ -29,6 +30,7 @@ Pages discussing server rules or mods and settings that are meant to promote the
 
 ## Raw Ideas & Philosophy
 Ideas and thoughts about game play and design philosophy. Also real fresh ideas that are yet to be refined and categorized.
+* [[Axioms]]
 * [[Naked Eidos]]
 * [[Losing is Fun!]]
 * [[Meta Game]]
