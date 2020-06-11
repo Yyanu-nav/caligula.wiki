@@ -1,4 +1,6 @@
-#Player's experience on first Log in
+
+
+# Player's experience on first Log in
 I logged into the server with the barest idea of what to expect. I had not yet read the discord pages though I knew they existed. I am aware discord will be mandatory at some point to verify my character.
 
 ## Character Creation
