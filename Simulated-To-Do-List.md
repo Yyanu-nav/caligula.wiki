@@ -1,4 +1,18 @@
-# List of things to be done in order if I have everything I needed to do it all at once
+# Projects along the way
+
+## The Interactive Fiction (IF) Walk-through
+This is a project to walk through the major automated quests and administrative structures in my idealized game server. Creating the players journey on the server as interactive fiction. 
+
+Might upgrade with screenshots - see local dev below
+
+## Play in the life of stories
+This goes along with the IF project. Just stories about what it might be like to play on the server.
+
+## Local Development
+In this project I install mods and build admin content on a local instance of Conan Exiles. The purpose is to build my skills for building the server later. Also, I can take screenshots from this to illustrate the IF walk-through.
+
+## Full development
+### List of things to be done in order if I have everything I needed to do it all at once
 1. Obtain a private server
 2. Make admin choices
 3. Install mods
