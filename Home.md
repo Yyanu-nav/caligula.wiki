@@ -5,11 +5,32 @@ Conan Exiles is a multiplayer survival game by Funcom. _Caligula_ is the working
 My name is Yyanu Nav. I'm the host of this repository and my dream would be to administer my own Conan Exiles server at some point. However if I find the right partner or team I might pass control to them at some point. For now, however this is my vision but I am excited to accept feedback and input from others. Using git anyone can contribute ... or even branch off from my vision. My vision grows from basic principles which I'll call the [[Axioms]].
 
 # Wiki Map
+## Project Pages
+[[Project list]]
+[[Road Map]]
+
+[[Server pitch]]
 ## Stories
 Examples of player and character experiences aspired to by this design.
+[[A day in the life]]
+[[A player's tale]]
+
 ## Lore, Sources and Research
 Literary and historical sources for lore and concepts in the game
-## Rules and Mods
+[[Lore Ideas]]
+[[Source Material]]
+[[Soul Debt]]
+
+## Rules and Mods and Mechanics
 Pages discussing server rules or mods and settings that are meant to promote the experiences
-## Philosophy
-Pages about the design and play philosophy underlying this project.
+[[Rules Ideas]]
+[[Duel Rules]]
+[[Dice Rules]]
+
+## Raw Ideas & Philosophy
+Ideas and thoughts about game play and design philosophy. Also real fresh ideas that are yet to be refined and categorized.
+[[Naked Eidos]]
+[[Losing is Fun!]]
+[[Meta Game]]
+ 
+
