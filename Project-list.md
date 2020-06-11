@@ -8,8 +8,8 @@ Might upgrade with screenshots - see local dev below
 ## Play in the life of stories
 This goes along with the IF project. Just stories about what it might be like to play on the server.
 eg. 
-* [A day in the life](https://github.com/Yyanu-nav/caligula/wiki/A-day-in-the-life)
-* [A player's tale](https://github.com/Yyanu-nav/caligula/wiki/A-player's-tale)
+* [[A day in the life]]
+* [[A player's tale]]
 
 ## Local Development
 In this project I install mods and build admin content on a local instance of Conan Exiles. The purpose is to build my skills for building the server later. Also, I can take screenshots from this to illustrate the IF walk-through.
