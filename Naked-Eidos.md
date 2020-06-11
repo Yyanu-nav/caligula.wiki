@@ -30,4 +30,4 @@ This is a place to drop idea fragments and brain farts.  Good ideas might be dev
 
 ***
 Ideas below this line have been developed  - follow the link for more.
-* Duels generally. Both arena and honor duels could benefit from a reporting system where the winning party submits a duel report to be consented to by the loser and approved by admin. subsequently it could be published for all players to enjoy.  Approved duels could figure into a game-wide ranking system.
+* [[Duel Rules]] Duels generally. Both arena and honor duels could benefit from a reporting system where the winning party submits a duel report to be consented to by the loser and approved by admin. subsequently it could be published for all players to enjoy.  Approved duels could figure into a game-wide ranking system.
