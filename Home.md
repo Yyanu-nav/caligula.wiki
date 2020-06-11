@@ -6,31 +6,31 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 
 # Wiki Map
 ## Project Pages
-[[Project list]]
-[[Road Map]]
-
-[[Server pitch]]
+* [[Project list]]
+* [[Road Map]]
+* [[Server pitch]]
 ## Stories
 Examples of player and character experiences aspired to by this design.
-[[A day in the life]]
-[[A player's tale]]
+* [[A day in the life]]
+* [[A player's tale]]
 
 ## Lore, Sources and Research
 Literary and historical sources for lore and concepts in the game
-[[Lore Ideas]]
-[[Source Material]]
-[[Soul Debt]]
+* [[Lore Ideas]]
+* [[Source Material]]
+* [[Soul Debt]]
 
 ## Rules and Mods and Mechanics
 Pages discussing server rules or mods and settings that are meant to promote the experiences
-[[Rules Ideas]]
-[[Duel Rules]]
-[[Dice Rules]]
+* [[Rules Ideas]]
+* [[Duel Rules]]
+* [[Dice Rules]]
+* [[Assassins Guild Rules]]
 
 ## Raw Ideas & Philosophy
 Ideas and thoughts about game play and design philosophy. Also real fresh ideas that are yet to be refined and categorized.
-[[Naked Eidos]]
-[[Losing is Fun!]]
-[[Meta Game]]
+* [[Naked Eidos]]
+* [[Losing is Fun!]]
+* [[Meta Game]]
  
 
