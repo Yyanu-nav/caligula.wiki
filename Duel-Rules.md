@@ -37,8 +37,7 @@ taken). Derko then says out of character that the combat will be resolved by RP 
 
 Anytime after another party has made a choice, the other party may withdraw or forfeit and the penalty will be as though they had lost the duel (except for the consequences of the duel itself).
 
-The duelists arrive at the time and place and 
-
-Example: 
+# Place Convention
+By default duels can occur in the Arena. There could be a permanent thespian arbiter there. Players register the duel with the arbiter announcing intent to fight. This can be relayed to discord. Maybe after the fight they can use the same arbiter to report their results. 
 
 
