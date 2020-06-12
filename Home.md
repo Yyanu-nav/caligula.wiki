@@ -35,5 +35,7 @@ Ideas and thoughts about game play and design philosophy. Also real fresh ideas 
 * [[Naked Eidos]]
 * [[Losing is Fun!]]
 * [[Meta Game]]
+* [[Lore should be light]]
+* [[Rules should me optional]]
  
 
