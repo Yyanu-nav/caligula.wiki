@@ -1,1 +1,3 @@
 Remember some words I wrote in evenia for the appendix e project. I describe somebody called the honour system for solo role-playing. Where the player is presented with a challenge they decide the skill or attributes for I guess piece of equipment they're going to use to meet the challenge then they roll the dice with the built-in high roller and interpret the results
+
+The owner of the system comes in because the exchange is reported and I shared amongst other players you can rate at so if you choose a dishonorable looking solution or at least hoping that looks really cheesy that you know you going to hear about it later. So that I think should be the method of arbitration perhaps between players planning to resolve character conflict I opposed rolls
