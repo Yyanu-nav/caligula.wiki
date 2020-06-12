@@ -1,0 +1,1 @@
+Remember some words I wrote in evenia for the appendix e project. I describe somebody called the honour system for solo role-playing. Where the player is presented with a challenge they decide the skill or attributes for I guess piece of equipment they're going to use to meet the challenge then they roll the dice with the built-in high roller and interpret the results
