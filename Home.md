@@ -6,6 +6,7 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 
 # Wiki Map
 ## Project Pages
+* [[Twine Walkthrough]]
 * [[Project list]]
 * [[Road Map]]
 * [[Server pitch]]
