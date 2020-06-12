@@ -15,6 +15,7 @@ My name is Yyanu Nav. I'm the host of this repository and my dream would be to a
 Examples of player and character experiences aspired to by this design.
 * [[A day in the life]]
 * [[A player's tale]]
+* [[Dice tales]]
 
 ## Lore, Sources and Research
 Literary and historical sources for lore and concepts in the game
