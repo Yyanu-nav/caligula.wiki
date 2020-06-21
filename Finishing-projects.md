@@ -10,4 +10,4 @@ So I went from the pure specs in the wiki to developing a twine interactive fict
 
 But this weekend I got into playing again. Invested time on Cursed Sands and made some connections. Started learning Pippi.  So that brings me back here.  Ideally looking at what I know and refactoring might give me some interesting new tasks.  On the other hand it is possible that my experiences with twine will send me down another path... of writing sim-throughs of other game idea's I've had but never played.
 
-
+With the weather change. I'm finding my routine structure is foundering.
