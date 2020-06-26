@@ -26,6 +26,7 @@ Literary and historical sources for lore and concepts in the game
 ## Rules and Mods and Mechanics
 Pages discussing server rules or mods and settings that are meant to promote the experiences
 * [[Rules Ideas]]
+* [[Mods to consider]]
 * [[Duel Rules]]
 * [[Dice Rules]]
 * [[Assassins Guild Rules]]
