@@ -9,7 +9,9 @@ A good hidden story would be to look at the Ghost fence as a symbol of the Emper
 # **New Rome and the _Circus Maximus_**
 
 The centerpiece of New Rome is the Circus, where every manner of blood sport is pursued to the highest level of excellence and the lowest level of depravity. While the city operates like other cities with rigid class hierarchies, social mobility is available to all who would brave the Circus. 
-
+A big city. Contains the Palace; mansions of all patricians...
+I picture a tiered city similar to "Charisat" in City of Bones by Martha Wells with the palace near the top. Almost every plebeian guild headquarters
+and living arrangement is in the city.
 
 
 # **Cesspool of the multiverse**
