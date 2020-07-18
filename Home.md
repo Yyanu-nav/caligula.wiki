@@ -39,5 +39,6 @@ Ideas and thoughts about game play and design philosophy. Also real fresh ideas 
 * [[Meta Game]]
 * [[Lore should be light]]
 * [[Rules should be optional]]
+* [[Lag latency and fair fights]]
  
 
