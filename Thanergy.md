@@ -9,3 +9,6 @@ Anyway the point of this dynamic is to make death's valuable and make each playe
 
 I think a simple faction based mechanic can let players attribute their thanergy (upon their own death) to another player or to a faction to serve a goal beyond their own death.  Behind the scenes the Emperor (and possibly his rivals) are manipulating their factions to their own ends. This way the player can have a transparent understanding of thanergy and can make meaningful choices about it while another agenda proceeds mysteriously, only to be discovered by others.
 
+---
+OOC thanergy can be managed through the #deathclaim system. (Do I have a page about that yet?) So for a death to count it must be claimed by the killer and optionally the victim. (ooh even here is an opportunity for a necromantic power struggle ... look up Oedipus at Colona and other tactical sacred death stories)
+
